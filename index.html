@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta
+      name="description"
+      content="Here you can markup your favorite sites"
+    />
+    <link rel="icon" href="./images/bookmark1.png">
+    <title>Bookmark</title>
+    <!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap" rel="stylesheet">
+     <!-- FontAwesome -->
+      <link rel="stylesheet" href="./CSS/all.min.css">
+     <!-- Bootstrap styles  -->
+      <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+<!-- Main Syle Sheet -->
+ <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <div class="container text-center d-flex flex-column flex-wrap  align-items-center " >
+        <h1 class=" "> Bookmarker </h1>
+       <form class="d-flex flex-column align-items-center gap-4 w-100 ">
+         <h2><i class="fa-solid fa-bookmark"></i>Bookmark your favorite sites<i class="fa-solid fa-bookmark"></i> </h2>
+        <div class="site-name d-flex flex-column w-100 gap-2">
+             <label for="siteName"><i class="fa-solid fa-book-bookmark pe-4"></i>  Site Name</label>
+         <input  placeholder="Bookmark Name" type="text" id="siteName" class="form-control " oninput="validate(nameRegex,siteNameInput)">
+        </div>
+         <div class="site-url d-flex flex-column w-100 gap-2">
+            <label for="siteURL" class=""><i class="fa-solid fa-link pe-4"></i> Site URL</label>
+         <input placeholder="Website Url" type="text" id="siteURL" class="form-control" oninput="validate(urlRegex,siteURLInput)">
+         </div>
+         <button type="reset" class="text-white" onclick="addRow()">Submit</button>
+       </form>
+     <table class="table mt-4 bg-light" >
+          <thead>
+            <tr><th class="">Index</th>
+            <th class="">Website Name</th>
+            <th class="">Visit</th>
+            <th class="">Delete</th>
+          </tr></thead>
+          <tbody id="tableContent">
+          
+           
+          </tbody>
+        </table>
+     
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
